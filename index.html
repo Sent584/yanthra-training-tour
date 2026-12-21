@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Training institute in 3D</title>
+<meta name="description" content="A photo-real 360-degree virtual tour of the Yanthra Labs training centre, a 15-seat training institute in a 1,258 sq ft shop space, in Yanthra Labs brand colours with the logo. Click arrows to move between the entry, reception, counselling cabin, break-out, waiting area, classroom, toilet corridor and wash lobby. Also includes a live 3D model, an animated walkthrough, a recorded walkthrough video and still renders.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f8f9fc,#0a1124);--surface:light-dark(#ffffff,#111b35);--ink:light-dark(#0f1b3d,#e9eefa);--text:light-dark(#334061,#c3cbe0);--mute:light-dark(#66738f,#93a0bd);--navy:#0f2557;--cyan:#29abe2;--blue:light-dark(#1a6fd1,#5fb2f0);--gold:#c9a227;--line:light-dark(#e4e9f2,#24314f);--band:light-dark(#eef2f8,#0e1730)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Manrope,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.brand b,button{font-family:"Plus Jakarta Sans",Manrope,system-ui,sans-serif}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1280px;margin:0 auto}
+.top{background:var(--navy);color:#fff;padding:14px max(5vw,16px);border-bottom:3px solid var(--gold)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}.logo{width:42px;height:40px}
+.brand b{font-size:22px;font-weight:700;line-height:1}.brand b span{color:var(--cyan);font-weight:500}
+.brand small{display:block;font:500 9.5px Manrope,sans-serif;letter-spacing:.28em;color:#e2bf55;margin-top:5px}
+.top .tag{font:600 13px "Plus Jakarta Sans",sans-serif;letter-spacing:.12em;color:#9fe0fb;text-transform:uppercase}
+h1{font-size:clamp(30px,4.6vw,48px);line-height:1.06;font-weight:800;margin:0 0 12px;color:var(--ink);letter-spacing:-.01em}
+h2{font-size:clamp(23px,2.8vw,30px);line-height:1.12;font-weight:700;margin:0 0 12px;color:var(--ink)}
+.eyebrow{font:700 12px "Plus Jakarta Sans",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+p{max-width:72ch;margin:0 0 12px}.lead{font-size:18px}
+button{font-weight:600;font-size:15px;min-height:44px;padding:8px 14px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;cursor:pointer}
+button:hover{border-color:var(--cyan)}button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+button:focus-visible,input:focus-visible,.tview:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+/* tour */
+.tstage{position:relative;border-radius:16px;overflow:hidden;background:#0f2557;aspect-ratio:16/9;max-height:78vh;width:100%}
+.tstage:fullscreen{border-radius:0;max-height:none;aspect-ratio:auto}
+.tview{position:absolute;inset:0;cursor:grab;touch-action:none}.tview:active{cursor:grabbing}.tview canvas{display:block;width:100%;height:100%}
+.hots{position:absolute;inset:0;pointer-events:none}
+.hot{position:absolute;left:0;top:0;pointer-events:auto;display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;padding:0;min-height:0;margin:-22px 0 0 -22px;color:#fff}
+.hot i{width:44px;height:44px;border-radius:50%;border:3px solid #fff;background:rgba(41,171,226,.55);box-shadow:0 0 0 6px rgba(15,37,87,.25),0 6px 18px rgba(0,0,0,.35);transition:transform .15s}
+.hot i::after{content:"";display:block;width:12px;height:12px;margin:13px auto;border-radius:50%;background:#fff}
+.hot span{font:600 13px "Plus Jakarta Sans",sans-serif;background:rgba(15,37,87,.82);padding:4px 10px;border-radius:8px;white-space:nowrap;border-bottom:2px solid var(--gold)}
+.hot:hover i,.hot:focus-visible i{transform:scale(1.15);background:var(--cyan)}
+.tbar{position:absolute;left:14px;top:14px;right:14px;display:flex;justify-content:space-between;align-items:flex-start;gap:10px;pointer-events:none}
+.tname{font:700 clamp(15px,2vw,20px) "Plus Jakarta Sans",sans-serif;color:#fff;background:rgba(15,37,87,.82);padding:8px 14px;border-radius:10px;border-left:4px solid var(--gold)}
+.tbtns{display:flex;gap:6px;pointer-events:auto}.tbtns button{background:rgba(15,37,87,.78);color:#fff;border-color:rgba(255,255,255,.25);backdrop-filter:blur(4px)}
+.tbtns button[aria-pressed=true]{background:var(--cyan);border-color:var(--cyan)}
+.tmap{position:absolute;right:14px;bottom:14px;width:clamp(96px,13vw,150px);background:rgba(255,255,255,.92);border-radius:12px;padding:6px;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.tmap svg{display:block;width:100%}.out{fill:#f3f6fb;stroke:#0f2557;stroke-width:.6}.cls{fill:#e3edf9}.wet{fill:#dbe6ee}.core{fill:#cfd5df}.cab{fill:#e9eef5;stroke:#0f2557;stroke-width:.25}.part{stroke:#0f2557;stroke-width:.5}
+.dot{fill:#29abe2;stroke:#fff;stroke-width:.5;cursor:pointer}.dot.on{fill:#c9a227;r:1.8}.me{fill:rgba(201,162,39,.45);pointer-events:none}
+.tload{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:#fff;font:600 15px "Plus Jakarta Sans",sans-serif;background:rgba(15,37,87,.8);padding:8px 14px;border-radius:10px}
+.tprog{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(255,255,255,.18);pointer-events:none}.tprog i{display:block;height:100%;width:0;background:var(--gold)}
+.tlist{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.thelp{position:absolute;left:14px;bottom:14px;font-size:13px;color:#fff;background:rgba(15,37,87,.6);padding:4px 10px;border-radius:8px;pointer-events:none}
+@media(max-width:640px){.thelp{display:none}.hot span{font-size:11px}}
+/* live model */
+.stage{position:relative;border-radius:16px;overflow:hidden;background:#b9c8d6}
+#view canvas{display:block;width:100%}
+#cap{position:absolute;left:14px;bottom:14px;font:600 15px "Plus Jakarta Sans",sans-serif;color:#fff;background:rgba(15,37,87,.78);padding:6px 12px;border-radius:8px;pointer-events:none}#cap:empty{display:none}
+.hint{position:absolute;right:14px;top:12px;font-size:13px;color:#fff;background:rgba(15,37,87,.55);padding:4px 10px;border-radius:8px;pointer-events:none}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px;align-items:center}
+#play{background:var(--navy);border-color:var(--navy);color:#fff}
+#views{display:flex;flex-wrap:wrap;gap:8px}
+.scrub{display:flex;gap:12px;align-items:center;margin-top:12px}.scrub input{flex:1;accent-color:var(--cyan);height:44px}
+.alt{background:var(--band)}
+video{width:100%;border-radius:16px;display:block;background:#000}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:18px}
+figure{margin:0}figure img{width:100%;display:block;border-radius:12px;aspect-ratio:16/9;object-fit:cover}
+figcaption{font-size:15px;margin-top:6px}figcaption b{display:block;color:var(--ink);font-family:"Plus Jakarta Sans",sans-serif}figcaption span{color:var(--mute);font-size:14px}
+.note{font-size:13px;color:var(--mute)}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><span class="brand"><svg class="logo" viewBox="0 0 200 190" aria-hidden="true"><defs><linearGradient id="lT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eafaff"/><stop offset=".5" stop-color="#9fe0fb"/><stop offset="1" stop-color="#3fb6e8"/></linearGradient><linearGradient id="lL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#46c1ef"/><stop offset=".5" stop-color="#2394cc"/><stop offset="1" stop-color="#156fa6"/></linearGradient><linearGradient id="lR" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a7fb5"/><stop offset=".5" stop-color="#0f4f86"/><stop offset="1" stop-color="#082c55"/></linearGradient><linearGradient id="lG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff4c8"/><stop offset=".3" stop-color="#f1d06a"/><stop offset=".55" stop-color="#c9a227"/><stop offset=".8" stop-color="#f6dc84"/><stop offset="1" stop-color="#9c7414"/></linearGradient></defs><polygon points="100,4 142,92 100,113 58,92" fill="url(#lT)"/><polygon points="50,103 95,126 95,181 8,181" fill="url(#lL)"/><polygon points="150,103 192,181 105,181 105,126" fill="url(#lR)"/><path d="M54 97.5 L100 119.5 L146 97.5 M100 119.5 L100 181" fill="none" stroke="url(#lG)" stroke-width="7" stroke-linejoin="round"/></svg><span><b>Yanthra <span>Labs</span></b><small>SMARTER SOLUTIONS FOR SMARTER WORLD</small></span></span><span class="tag">Training Centre · Virtual tour</span></div></header>
+
+<section class="band"><div class="wrap" id="tour">
+  <p class="eyebrow">360° virtual tour</p>
+  <h1>Step inside the Yanthra Labs Training Centre</h1>
+  <p class="lead">These are photo-real 360° views of revised option A, fitted out in Yanthra Labs colours. It plays on its own, turning around each spot and moving to the next. Drag to take over, click a circle or a dot on the plan to jump, and press Play tour to carry on.</p>
+  <div class="tstage">
+    <div class="tview" aria-label="360 degree view. Drag or use arrow keys to look around."></div>
+    <div class="hots"></div>
+    <div class="tbar"><div class="tname">Loading…</div><div class="tbtns"><button class="tprev" type="button" aria-label="Previous spot">‹</button><button class="tnext" type="button" aria-label="Next spot">›</button><button class="tauto" type="button" aria-pressed="true">Pause tour</button><button class="tfull" type="button">Full screen</button></div></div>
+    <div class="tmap"></div><div class="tprog" aria-hidden="true"><i></i></div><div class="thelp">Drag to look · scroll to zoom</div><div class="tload" hidden>Loading view…</div>
+  </div>
+  <div class="tlist" role="group" aria-label="Tour spots"></div>
+  <p class="note">Rendered with physically based lighting: daylight through the windows plus the ceiling panels. Finishes, furniture and outside views show the intent only, not final selections.</p>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <p class="eyebrow">Virtual tour video</p>
+  <h2>A 76-second photo-real tour</h2>
+  <p>The same photo-real finish as the 360° views, cut as a video you can share: entry and reception, waiting, break-out, counselling cabin, the classroom, the toilet corridor and the wash lobby with separate Ladies and Gents WCs.</p>
+  <video src="virtual-tour.mp4" controls preload="metadata" poster="renders/tour-poster.jpg"></video>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <p class="eyebrow">Interactive model</p>
+  <h2>Move through the live 3D model</h2>
+  <p>This is the same layout as a real-time model you can drive yourself: the front office, a 16-seat classroom with 4' aisles, a 4'6" toilet corridor, and separate Ladies and Gents WCs. Pick an area or play the walkthrough.</p>
+  <div class="stage"><div id="view"></div><div id="cap"></div><div class="hint">Drag to look around</div></div>
+  <div class="scrub"><button id="play">Play walkthrough</button><input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Walkthrough position"></div>
+  <div class="ctrl"><div id="views" role="group" aria-label="Areas"></div></div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>Live-model walkthrough video</h2>
+  <p>This is an 81-second recorded tour of the live model. It starts with an aerial view, then goes through the entry, reception, counselling cabin, break-out and waiting area, around the classroom, and down the toilet corridor to the wash lobby and WCs.</p>
+  <video src="walkthrough.mp4" controls preload="metadata" poster="renders/view5.jpg"></video>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Renders of each area</h2>
+  <div class="gal" id="gal"></div>
+</div></section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/environments/RoomEnvironment.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/geometries/RoundedBoxGeometry.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/objects/Reflector.js"></script>
+<script>
+{
+const g=[
+ ['Overview','The whole floor from above, with the ceiling removed'],
+ ['Entry and reception','The reception counter faces the door from the lift lobby'],
+ ['Break-out and tea point','Two round tables and a tea counter by the side windows'],
+ ['Waiting area','A three-seat sofa in brand blue on the stair wall'],
+ ['Counselling cabin','A glass-walled cabin in the corner with windows on two sides'],
+ ['Classroom from the back','16 seats in 4 rows of 4, facing the screen wall'],
+ ['Classroom from the trainer','The view the trainer has of the class'],
+ ['Classroom side aisle',"A 4' aisle on each side, with lockers at the back"],
+ ['Toilet corridor',"4'6\" wide, running straight from the front office"],
+ ['Wash lobby and WCs','A shared 2-basin vanity, and separate Ladies and Gents WCs']
+];
+document.getElementById('gal').innerHTML=g.map((x,i)=>`<figure><img src="renders/view${i}.jpg" alt="${x[0]} render" loading="lazy"><figcaption><b>${x[0]}</b><span>${x[1]}</span></figcaption></figure>`).join('');
+}
+</script>
+<script src="scene.js"></script>
+<script src="tour.js"></script>
+</body>
+</html>
